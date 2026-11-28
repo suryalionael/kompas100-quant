@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-27T19:35:31+00:00",
+  "generated_at_utc": "2026-11-28T18:21:54+00:00",
   "strategy_status": "naive_momentum_interim",
   "base_capital_idr": 100000000,
   "shortlist": [
@@ -140,6 +140,23 @@
       "position_idr": 10000000.0
     },
     {
+      "ticker": "KPIG",
+      "sector": "Real Estate",
+      "score": 15.38,
+      "levels": {
+        "ticker": "KPIG",
+        "as_of_date": "2026-11-27",
+        "setup": "atr_band",
+        "entry": 30.0,
+        "atr": 2.36,
+        "stop": 26.46,
+        "target": 37.07,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
       "ticker": "BBTN",
       "sector": "Financial Services",
       "score": 15.0,
@@ -151,23 +168,6 @@
         "atr": 36.43,
         "stop": 980.36,
         "target": 1144.29,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "AMRT",
-      "sector": "Consumer Defensive",
-      "score": 14.21,
-      "levels": {
-        "ticker": "AMRT",
-        "as_of_date": "2026-11-27",
-        "setup": "atr_band",
-        "entry": 1045.0,
-        "atr": 47.86,
-        "stop": 973.21,
-        "target": 1188.57,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
