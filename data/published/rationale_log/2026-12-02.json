@@ -1,0 +1,223 @@
+[
+  {
+    "date": "2026-12-02",
+    "ticker": "AMRT",
+    "action": "hold",
+    "technical_notes": "RSI14 53.4; 20D momentum +23.6%; -19.2% vs MA200; -45.1% from 52w high; 20D relative strength vs IHSG +13.2pp",
+    "fundamental_notes": "P/E 12.3x; P/BV 2.46x; ROE 19.4%; DER 0.10x; overall health 91/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 1,075, stop 1,004, target 1,216); sector: Consumer Defensive",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -1.15,
+      "today_return_pct": 0.94,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "ASII",
+    "action": "close",
+    "technical_notes": "RSI14 61.6; 20D momentum +16.3%; +8.4% vs MA200; -19.9% from 52w high; 20D relative strength vs IHSG +6.0pp",
+    "fundamental_notes": "P/E 7.7x; P/BV 0.96x; ROE 11.6%; DER 0.39x; overall health 100/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -1.45,
+      "today_return_pct": -3.39,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "BBCA",
+    "action": "hold",
+    "technical_notes": "RSI14 65.4; 20D momentum +23.2%; -0.9% vs MA200; -25.5% from 52w high; 20D relative strength vs IHSG +12.9pp",
+    "fundamental_notes": "P/E 12.2x; P/BV 2.58x; ROE 21.2%; overall health 76/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 6,075, stop 5,772, target 6,680); sector: Financial Services",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -0.72,
+      "today_return_pct": 0.0,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "BBTN",
+    "action": "hold",
+    "technical_notes": "RSI14 52.8; 20D momentum +20.0%; -14.6% vs MA200; -32.2% from 52w high; 20D relative strength vs IHSG +9.7pp",
+    "fundamental_notes": "P/E 3.6x; P/BV 0.40x; ROE 11.1%; overall health 85/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 1,020, stop 963, target 1,134); sector: Financial Services",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -0.64,
+      "today_return_pct": -3.32,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "BBYB",
+    "action": "hold",
+    "technical_notes": "RSI14 55.2; 20D momentum +18.8%; -29.4% vs MA200; -71.2% from 52w high; 20D relative strength vs IHSG +8.5pp",
+    "fundamental_notes": "P/E 4.3x; P/BV 0.50x; ROE 12.3%; overall health 85/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 177, stop 162, target 208); sector: Financial Services",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -0.45,
+      "today_return_pct": -1.67,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "BNBR",
+    "action": "open",
+    "technical_notes": "RSI14 54.8; 20D momentum +25.6%; -53.7% vs MA200; -81.4% from 52w high; 20D relative strength vs IHSG +15.3pp",
+    "fundamental_notes": "P/E 29.1x; P/BV 2.29x; ROE 2.6%; DER 1.50x; overall health 81/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 49, stop 44, target 60); sector: Industrials",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": 1.36,
+      "today_return_pct": 6.52,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "DEWA",
+    "action": "open",
+    "technical_notes": "RSI14 53.9; 20D momentum +20.9%; -32.3% vs MA200; -69.1% from 52w high; 20D relative strength vs IHSG +10.6pp",
+    "fundamental_notes": "P/E 2.1x; P/BV 1.26x; ROE 70.7%; DER 0.76x; overall health 100/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 266, stop 237, target 323); sector: Energy",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -0.0,
+      "today_return_pct": -2.92,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "ICBP",
+    "action": "hold",
+    "technical_notes": "RSI14 67.1; 20D momentum +21.5%; +4.9% vs MA200; -13.5% from 52w high; 20D relative strength vs IHSG +11.2pp",
+    "fundamental_notes": "P/E 10.0x; P/BV 1.51x; ROE 13.5%; DER 0.65x; overall health 100/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 7,200, stop 6,943, target 7,714); sector: Consumer Defensive",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -0.95,
+      "today_return_pct": 0.0,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "KPIG",
+    "action": "hold",
+    "technical_notes": "RSI14 47.9; 20D momentum +20.0%; -62.4% vs MA200; -90.0% from 52w high; 20D relative strength vs IHSG +8.3pp",
+    "fundamental_notes": "P/E 6.8x; P/BV 0.11x; ROE 1.6%; DER 0.18x; overall health 100/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 30, stop 27, target 36); sector: Real Estate",
+    "money_flow_proxies": {
+      "date": "2026-12-01",
+      "volume_zscore": -1.06,
+      "today_return_pct": 0.0,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "MAPA",
+    "action": "close",
+    "technical_notes": "RSI14 51.8; 20D momentum +13.8%; -1.3% vs MA200; -17.9% from 52w high; 20D relative strength vs IHSG +3.4pp",
+    "fundamental_notes": "P/E 9.6x; P/BV 1.88x; ROE 21.6%; DER 0.28x; overall health 91/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -1.01,
+      "today_return_pct": -3.12,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "MIKA",
+    "action": "close",
+    "technical_notes": "RSI14 57.5; 20D momentum +14.2%; -15.8% vs MA200; -40.6% from 52w high; 20D relative strength vs IHSG +3.9pp",
+    "fundamental_notes": "P/E 14.7x; P/BV 2.73x; ROE 18.4%; DER 0.00x; overall health 91/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -0.92,
+      "today_return_pct": -1.0,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "PWON",
+    "action": "hold",
+    "technical_notes": "RSI14 68.9; 20D momentum +28.3%; +14.3% vs MA200; -21.8% from 52w high; 20D relative strength vs IHSG +18.0pp",
+    "fundamental_notes": "P/E 7.5x; P/BV 0.70x; ROE 9.0%; DER 0.22x; overall health 100/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 326, stop 310, target 359); sector: Real Estate",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -0.79,
+      "today_return_pct": 0.62,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "SMRA",
+    "action": "open",
+    "technical_notes": "RSI14 60.2; 20D momentum +18.2%; -5.2% vs MA200; -31.4% from 52w high; 20D relative strength vs IHSG +7.9pp",
+    "fundamental_notes": "P/E 7.6x; P/BV 0.39x; ROE 6.6%; DER 0.96x; overall health 100/100",
+    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5427.54; 20D annualized volatility 18.52%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 286, stop 272, target 314); sector: Real Estate",
+    "money_flow_proxies": {
+      "date": "2026-12-02",
+      "volume_zscore": -0.98,
+      "today_return_pct": -0.69,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  }
+]
