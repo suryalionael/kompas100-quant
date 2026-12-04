@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-03T12:47:44+00:00",
+  "generated_at_utc": "2026-12-04T19:20:51+00:00",
   "strategy_status": "naive_momentum_interim",
   "base_capital_idr": 100000000,
   "shortlist": [
     {
       "ticker": "PWON",
       "sector": "Real Estate",
-      "score": 25.58,
+      "score": 23.26,
       "levels": {
         "ticker": "PWON",
-        "as_of_date": "2026-12-03",
+        "as_of_date": "2026-12-04",
         "setup": "atr_band",
-        "entry": 324.0,
-        "atr": 10.57,
-        "stop": 308.14,
-        "target": 355.71,
+        "entry": 318.0,
+        "atr": 10.86,
+        "stop": 301.71,
+        "target": 350.57,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
@@ -23,83 +23,15 @@
     {
       "ticker": "KPIG",
       "sector": "Real Estate",
-      "score": 25.0,
-      "levels": {
-        "ticker": "KPIG",
-        "as_of_date": "2026-12-02",
-        "setup": "atr_band",
-        "entry": 30.0,
-        "atr": 1.86,
-        "stop": 27.21,
-        "target": 35.57,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "BUVA",
-      "sector": "Consumer Cyclical",
-      "score": 20.93,
-      "levels": {
-        "ticker": "BUVA",
-        "as_of_date": "2026-12-03",
-        "setup": "atr_band",
-        "entry": 312.0,
-        "atr": 21.14,
-        "stop": 280.29,
-        "target": 375.43,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "BNBR",
-      "sector": "Industrials",
       "score": 20.0,
       "levels": {
-        "ticker": "BNBR",
+        "ticker": "KPIG",
         "as_of_date": "2026-12-03",
         "setup": "atr_band",
-        "entry": 48.0,
-        "atr": 3.57,
-        "stop": 42.64,
-        "target": 58.71,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "ICBP",
-      "sector": "Consumer Defensive",
-      "score": 17.96,
-      "levels": {
-        "ticker": "ICBP",
-        "as_of_date": "2026-12-03",
-        "setup": "breakout",
-        "entry": 7225.0,
-        "atr": 167.86,
-        "stop": 6973.21,
-        "target": 7728.57,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "DEWA",
-      "sector": "Energy",
-      "score": 17.39,
-      "levels": {
-        "ticker": "DEWA",
-        "as_of_date": "2026-12-03",
-        "setup": "atr_band",
-        "entry": 270.0,
-        "atr": 18.86,
-        "stop": 241.71,
-        "target": 326.57,
+        "entry": 30.0,
+        "atr": 1.64,
+        "stop": 27.54,
+        "target": 34.93,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
@@ -108,15 +40,32 @@
     {
       "ticker": "GGRM",
       "sector": "Consumer Defensive",
-      "score": 16.78,
+      "score": 17.91,
       "levels": {
         "ticker": "GGRM",
-        "as_of_date": "2026-12-03",
+        "as_of_date": "2026-12-04",
         "setup": "breakout",
-        "entry": 17400.0,
-        "atr": 542.86,
-        "stop": 16585.71,
-        "target": 19028.57,
+        "entry": 17775.0,
+        "atr": 564.29,
+        "stop": 16928.57,
+        "target": 19467.86,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "DEWA",
+      "sector": "Energy",
+      "score": 17.86,
+      "levels": {
+        "ticker": "DEWA",
+        "as_of_date": "2026-12-04",
+        "setup": "atr_band",
+        "entry": 264.0,
+        "atr": 18.14,
+        "stop": 236.79,
+        "target": 318.43,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
@@ -125,15 +74,83 @@
     {
       "ticker": "BBCA",
       "sector": "Financial Services",
-      "score": 16.1,
+      "score": 17.31,
       "levels": {
         "ticker": "BBCA",
-        "as_of_date": "2026-12-03",
+        "as_of_date": "2026-12-04",
+        "setup": "breakout",
+        "entry": 6100.0,
+        "atr": 203.57,
+        "stop": 5794.64,
+        "target": 6710.71,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "BNBR",
+      "sector": "Industrials",
+      "score": 15.0,
+      "levels": {
+        "ticker": "BNBR",
+        "as_of_date": "2026-12-04",
         "setup": "atr_band",
-        "entry": 5950.0,
-        "atr": 205.36,
-        "stop": 5641.96,
-        "target": 6566.07,
+        "entry": 46.0,
+        "atr": 3.43,
+        "stop": 40.86,
+        "target": 56.29,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "ICBP",
+      "sector": "Consumer Defensive",
+      "score": 14.23,
+      "levels": {
+        "ticker": "ICBP",
+        "as_of_date": "2026-12-04",
+        "setup": "breakout",
+        "entry": 7225.0,
+        "atr": 151.79,
+        "stop": 6997.32,
+        "target": 7680.36,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "SSIA",
+      "sector": "Industrials",
+      "score": 14.01,
+      "levels": {
+        "ticker": "SSIA",
+        "as_of_date": "2026-12-04",
+        "setup": "breakout",
+        "entry": 1180.0,
+        "atr": 57.14,
+        "stop": 1094.29,
+        "target": 1351.43,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "ASII",
+      "sector": "Industrials",
+      "score": 14.0,
+      "levels": {
+        "ticker": "ASII",
+        "as_of_date": "2026-12-04",
+        "setup": "atr_band",
+        "entry": 5700.0,
+        "atr": 196.43,
+        "stop": 5405.36,
+        "target": 6289.29,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
@@ -142,32 +159,15 @@
     {
       "ticker": "BBYB",
       "sector": "Financial Services",
-      "score": 14.38,
+      "score": 12.58,
       "levels": {
         "ticker": "BBYB",
-        "as_of_date": "2026-12-03",
+        "as_of_date": "2026-12-04",
         "setup": "atr_band",
-        "entry": 175.0,
-        "atr": 10.0,
-        "stop": 160.0,
-        "target": 205.0,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "ARTO",
-      "sector": "Financial Services",
-      "score": 13.86,
-      "levels": {
-        "ticker": "ARTO",
-        "as_of_date": "2026-12-03",
-        "setup": "atr_band",
-        "entry": 575.0,
-        "atr": 36.5,
-        "stop": 520.25,
-        "target": 684.5,
+        "entry": 170.0,
+        "atr": 9.93,
+        "stop": 155.11,
+        "target": 199.79,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
