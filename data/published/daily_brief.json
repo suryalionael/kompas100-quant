@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T19:20:51+00:00",
+  "generated_at_utc": "2026-12-05T18:52:17+00:00",
   "strategy_status": "naive_momentum_interim",
   "base_capital_idr": 100000000,
   "shortlist": [
@@ -15,23 +15,6 @@
         "atr": 10.86,
         "stop": 301.71,
         "target": 350.57,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "KPIG",
-      "sector": "Real Estate",
-      "score": 20.0,
-      "levels": {
-        "ticker": "KPIG",
-        "as_of_date": "2026-12-03",
-        "setup": "atr_band",
-        "entry": 30.0,
-        "atr": 1.64,
-        "stop": 27.54,
-        "target": 34.93,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
@@ -83,6 +66,23 @@
         "atr": 203.57,
         "stop": 5794.64,
         "target": 6710.71,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "KPIG",
+      "sector": "Real Estate",
+      "score": 15.38,
+      "levels": {
+        "ticker": "KPIG",
+        "as_of_date": "2026-12-04",
+        "setup": "atr_band",
+        "entry": 30.0,
+        "atr": 1.36,
+        "stop": 27.96,
+        "target": 34.07,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,

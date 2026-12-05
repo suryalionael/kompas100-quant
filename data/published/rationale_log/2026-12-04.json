@@ -1,27 +1,10 @@
 [
   {
     "date": "2026-12-04",
-    "ticker": "ARTO",
-    "action": "close",
-    "technical_notes": "RSI14 45.5; 20D momentum +5.8%; -48.5% vs MA200; -75.5% from 52w high; 20D relative strength vs IHSG -1.3pp",
-    "fundamental_notes": "P/E 21.7x; P/BV 0.87x; ROE 4.2%; overall health 85/100",
-    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
-    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
-    "money_flow_proxies": {
-      "date": "2026-12-04",
-      "volume_zscore": -0.59,
-      "today_return_pct": -5.22,
-      "volume_spike_no_followthrough": false,
-      "price_up_declining_volume": false
-    },
-    "money_flow_notes": null
-  },
-  {
-    "date": "2026-12-04",
     "ticker": "ASII",
-    "action": "open",
+    "action": "hold",
     "technical_notes": "RSI14 60.2; 20D momentum +14.0%; +8.6% vs MA200; -19.9% from 52w high; 20D relative strength vs IHSG +6.9pp",
-    "fundamental_notes": "P/E 7.5x; P/BV 0.93x; ROE 11.6%; DER 0.39x; overall health 100/100",
+    "fundamental_notes": "P/E 7.8x; P/BV 0.95x; ROE 11.6%; DER 0.39x; overall health 100/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 5,700, stop 5,405, target 6,289); sector: Industrials",
     "money_flow_proxies": {
@@ -38,7 +21,7 @@
     "ticker": "BBCA",
     "action": "hold",
     "technical_notes": "RSI14 63.8; 20D momentum +17.3%; -0.3% vs MA200; -24.3% from 52w high; 20D relative strength vs IHSG +10.2pp",
-    "fundamental_notes": "P/E 12.3x; P/BV 2.58x; ROE 21.2%; overall health 76/100",
+    "fundamental_notes": "P/E 12.5x; P/BV 2.64x; ROE 21.2%; overall health 76/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 6,100, stop 5,795, target 6,711); sector: Financial Services",
     "money_flow_proxies": {
@@ -55,7 +38,7 @@
     "ticker": "BBYB",
     "action": "hold",
     "technical_notes": "RSI14 49.6; 20D momentum +12.6%; -31.7% vs MA200; -72.4% from 52w high; 20D relative strength vs IHSG +5.4pp",
-    "fundamental_notes": "P/E 4.4x; P/BV 0.51x; ROE 12.3%; overall health 85/100",
+    "fundamental_notes": "P/E 4.3x; P/BV 0.50x; ROE 12.3%; overall health 85/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 170, stop 155, target 200); sector: Financial Services",
     "money_flow_proxies": {
@@ -72,7 +55,7 @@
     "ticker": "BNBR",
     "action": "hold",
     "technical_notes": "RSI14 48.5; 20D momentum +15.0%; -56.3% vs MA200; -82.6% from 52w high; 20D relative strength vs IHSG +7.9pp",
-    "fundamental_notes": "P/E 32.4x; P/BV 2.56x; ROE 2.6%; DER 1.50x; overall health 81/100",
+    "fundamental_notes": "P/E 31.1x; P/BV 2.45x; ROE 2.6%; DER 1.50x; overall health 81/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 46, stop 41, target 56); sector: Industrials",
     "money_flow_proxies": {
@@ -86,27 +69,10 @@
   },
   {
     "date": "2026-12-04",
-    "ticker": "BUVA",
-    "action": "close",
-    "technical_notes": "RSI14 46.9; 20D momentum +19.5%; -59.9% vs MA200; -86.3% from 52w high; 20D relative strength vs IHSG +12.4pp",
-    "fundamental_notes": "P/E 315.2x; P/BV 3.51x; ROE 1.7%; DER 0.20x; quality flag: excluded_fundamental; overall health 80/100",
-    "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
-    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
-    "money_flow_proxies": {
-      "date": "2026-12-04",
-      "volume_zscore": -0.35,
-      "today_return_pct": 1.92,
-      "volume_spike_no_followthrough": false,
-      "price_up_declining_volume": true
-    },
-    "money_flow_notes": null
-  },
-  {
-    "date": "2026-12-04",
     "ticker": "DEWA",
     "action": "hold",
     "technical_notes": "RSI14 52.8; 20D momentum +17.9%; -32.5% vs MA200; -69.3% from 52w high; 20D relative strength vs IHSG +10.7pp",
-    "fundamental_notes": "P/E 2.4x; P/BV 1.28x; ROE 70.7%; DER 0.76x; overall health 100/100",
+    "fundamental_notes": "P/E 2.1x; P/BV 1.25x; ROE 70.7%; DER 0.76x; overall health 100/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 264, stop 237, target 318); sector: Energy",
     "money_flow_proxies": {
@@ -123,7 +89,7 @@
     "ticker": "GGRM",
     "action": "hold",
     "technical_notes": "RSI14 64.9; 20D momentum +17.9%; +8.8% vs MA200; -18.6% from 52w high; 20D relative strength vs IHSG +10.8pp",
-    "fundamental_notes": "P/E 6.7x; P/BV 0.51x; ROE 7.8%; overall health 90/100",
+    "fundamental_notes": "P/E 7.0x; P/BV 0.52x; ROE 7.8%; overall health 90/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 17,775, stop 16,929, target 19,468); sector: Consumer Defensive",
     "money_flow_proxies": {
@@ -156,13 +122,13 @@
     "date": "2026-12-04",
     "ticker": "KPIG",
     "action": "hold",
-    "technical_notes": "RSI14 47.9; 20D momentum +20.0%; -61.8% vs MA200; -90.0% from 52w high; 20D relative strength vs IHSG +12.4pp",
+    "technical_notes": "RSI14 47.9; 20D momentum +15.4%; -61.5% vs MA200; -90.0% from 52w high; 20D relative strength vs IHSG +8.3pp",
     "fundamental_notes": "P/E 6.8x; P/BV 0.11x; ROE 1.6%; DER 0.18x; overall health 100/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
-    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 30, stop 28, target 35); sector: Real Estate",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 30, stop 28, target 34); sector: Real Estate",
     "money_flow_proxies": {
-      "date": "2026-12-03",
-      "volume_zscore": -0.98,
+      "date": "2026-12-04",
+      "volume_zscore": -0.89,
       "today_return_pct": 0.0,
       "volume_spike_no_followthrough": false,
       "price_up_declining_volume": false
@@ -174,7 +140,7 @@
     "ticker": "PWON",
     "action": "hold",
     "technical_notes": "RSI14 63.1; 20D momentum +23.3%; +11.6% vs MA200; -23.7% from 52w high; 20D relative strength vs IHSG +16.1pp",
-    "fundamental_notes": "P/E 7.8x; P/BV 0.67x; ROE 9.0%; DER 0.22x; overall health 100/100",
+    "fundamental_notes": "P/E 7.5x; P/BV 0.66x; ROE 9.0%; DER 0.22x; overall health 100/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 318, stop 302, target 351); sector: Real Estate",
     "money_flow_proxies": {
@@ -189,9 +155,9 @@
   {
     "date": "2026-12-04",
     "ticker": "SSIA",
-    "action": "open",
+    "action": "hold",
     "technical_notes": "RSI14 53.6; 20D momentum +14.0%; -21.8% vs MA200; -40.4% from 52w high; 20D relative strength vs IHSG +6.9pp",
-    "fundamental_notes": "P/E 21.4x; P/BV 0.90x; ROE 6.1%; DER 0.28x; overall health 100/100",
+    "fundamental_notes": "P/E 23.1x; P/BV 0.95x; ROE 6.1%; DER 0.28x; overall health 100/100",
     "macro_notes": "IHSG regime: Neutral (score +0); IHSG close 5410.69; 20D annualized volatility 17.57%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 1,180, stop 1,094, target 1,351); sector: Industrials",
     "money_flow_proxies": {

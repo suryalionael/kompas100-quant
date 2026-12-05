@@ -1,10 +1,10 @@
 {
-  "scanned_at_utc": "2026-12-04T19:20:50+00:00",
+  "scanned_at_utc": "2026-12-05T18:52:17+00:00",
   "trigger": "schedule",
   "market_date": "2026-12-04",
   "tickers_total": 100,
   "tickers_fetched": 100,
   "tickers_validated": 100,
-  "features_rows": 76528,
+  "features_rows": 76529,
   "stale_tickers": []
 }
