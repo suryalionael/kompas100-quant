@@ -4,7 +4,7 @@
     "ticker": "BBCA",
     "action": "hold",
     "technical_notes": "RSI14 53.7; 20D momentum +7.3%; -3.2% vs MA200; -26.4% from 52w high; 20D relative strength vs IHSG +9.8pp",
-    "fundamental_notes": "P/E 12.0x; P/BV 2.55x; ROE 21.2%; overall health 76/100",
+    "fundamental_notes": "P/E 12.2x; P/BV 2.56x; ROE 21.2%; overall health 76/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 5,900, stop 5,654, target 6,393); sector: Financial Services",
     "money_flow_proxies": {
@@ -21,7 +21,7 @@
     "ticker": "ELSA",
     "action": "hold",
     "technical_notes": "RSI14 53.4; 20D momentum +4.2%; -5.2% vs MA200; -36.4% from 52w high; 20D relative strength vs IHSG +6.7pp",
-    "fundamental_notes": "P/E 5.1x; P/BV 0.80x; ROE 16.2%; DER 0.07x; overall health 100/100",
+    "fundamental_notes": "P/E 5.0x; P/BV 0.79x; ROE 16.2%; DER 0.07x; overall health 100/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 620, stop 597, target 666); sector: Energy",
     "money_flow_proxies": {
@@ -38,7 +38,7 @@
     "ticker": "GGRM",
     "action": "hold",
     "technical_notes": "RSI14 56.1; 20D momentum +7.5%; +5.4% vs MA200; -20.8% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +9.9pp",
-    "fundamental_notes": "P/E 6.8x; P/BV 0.51x; ROE 7.8%; overall health 90/100",
+    "fundamental_notes": "P/E 6.6x; P/BV 0.50x; ROE 7.8%; overall health 90/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 17,275, stop 16,445, target 18,936); sector: Consumer Defensive",
     "money_flow_proxies": {
@@ -55,7 +55,7 @@
     "ticker": "ICBP",
     "action": "hold",
     "technical_notes": "RSI14 65.2; 20D momentum +8.2%; +6.0% vs MA200; -12.3% from 52w high; 20D relative strength vs IHSG +10.7pp",
-    "fundamental_notes": "P/E 10.1x; P/BV 1.53x; ROE 13.5%; DER 0.65x; overall health 100/100",
+    "fundamental_notes": "P/E 10.2x; P/BV 1.52x; ROE 13.5%; DER 0.65x; overall health 100/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 7,250, stop 7,033, target 7,684); sector: Consumer Defensive",
     "money_flow_proxies": {
@@ -72,7 +72,7 @@
     "ticker": "INDF",
     "action": "hold",
     "technical_notes": "RSI14 68.2; 20D momentum +8.6%; +13.2% vs MA200; -0.7% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +11.1pp",
-    "fundamental_notes": "P/E 6.3x; P/BV 0.84x; ROE 13.1%; DER 0.60x; overall health 100/100",
+    "fundamental_notes": "P/E 6.2x; P/BV 0.83x; ROE 13.1%; DER 0.60x; overall health 100/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 7,600, stop 7,332, target 8,136); sector: Consumer Defensive",
     "money_flow_proxies": {
@@ -89,7 +89,7 @@
     "ticker": "KLBF",
     "action": "hold",
     "technical_notes": "RSI14 51.2; 20D momentum +2.6%; -3.0% vs MA200; -36.1% from 52w high; 20D relative strength vs IHSG +5.1pp",
-    "fundamental_notes": "P/E 9.3x; P/BV 1.39x; ROE 15.1%; DER 0.01x; overall health 100/100",
+    "fundamental_notes": "P/E 9.5x; P/BV 1.42x; ROE 15.1%; DER 0.01x; overall health 100/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 780, stop 747, target 845); sector: Healthcare",
     "money_flow_proxies": {
@@ -106,7 +106,7 @@
     "ticker": "MAPA",
     "action": "hold",
     "technical_notes": "RSI14 52.0; 20D momentum +3.3%; -1.0% vs MA200; -17.3% from 52w high; 20D relative strength vs IHSG +5.8pp",
-    "fundamental_notes": "P/E 8.9x; P/BV 1.74x; ROE 21.6%; DER 0.28x; overall health 100/100",
+    "fundamental_notes": "P/E 9.0x; P/BV 1.77x; ROE 21.6%; DER 0.28x; overall health 91/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 620, stop 585, target 690); sector: Consumer Cyclical",
     "money_flow_proxies": {
@@ -140,7 +140,7 @@
     "ticker": "PWON",
     "action": "hold",
     "technical_notes": "RSI14 51.2; 20D momentum +8.7%; +5.7% vs MA200; -28.0% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +11.2pp",
-    "fundamental_notes": "P/E 7.3x; P/BV 0.62x; ROE 9.0%; DER 0.22x; overall health 100/100",
+    "fundamental_notes": "P/E 7.2x; P/BV 0.63x; ROE 9.0%; DER 0.22x; overall health 100/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 300, stop 284, target 333); sector: Real Estate",
     "money_flow_proxies": {
@@ -157,7 +157,7 @@
     "ticker": "UNTR",
     "action": "hold",
     "technical_notes": "RSI14 60.4; 20D momentum +2.1%; -0.5% vs MA200; -19.5% from 52w high; 20D relative strength vs IHSG +4.6pp",
-    "fundamental_notes": "P/E 11.4x; P/BV 0.89x; ROE 7.4%; DER 0.27x; overall health 100/100",
+    "fundamental_notes": "P/E 11.7x; P/BV 0.89x; ROE 7.4%; DER 0.27x; overall health 100/100",
     "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5211.71; 20D annualized volatility 17.26%",
     "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 25,500, stop 24,675, target 27,150); sector: Basic Materials",
     "money_flow_proxies": {
