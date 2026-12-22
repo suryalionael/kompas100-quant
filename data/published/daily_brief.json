@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-21T19:54:30+00:00",
+  "generated_at_utc": "2026-12-22T17:38:57+00:00",
   "strategy_status": "naive_momentum_interim",
   "base_capital_idr": 100000000,
   "shortlist": [
     {
       "ticker": "UNTR",
       "sector": "Basic Materials",
-      "score": 10.61,
+      "score": 7.4,
       "levels": {
         "ticker": "UNTR",
-        "as_of_date": "2026-12-21",
+        "as_of_date": "2026-12-22",
         "setup": "breakout",
-        "entry": 25550.0,
-        "atr": 607.14,
-        "stop": 24639.29,
-        "target": 27371.43,
+        "entry": 25025.0,
+        "atr": 608.93,
+        "stop": 24111.61,
+        "target": 26851.79,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
@@ -23,134 +23,15 @@
     {
       "ticker": "ACES",
       "sector": "Consumer Cyclical",
-      "score": 8.57,
+      "score": 6.18,
       "levels": {
         "ticker": "ACES",
-        "as_of_date": "2026-12-21",
+        "as_of_date": "2026-12-22",
         "setup": "breakout",
-        "entry": 380.0,
+        "entry": 378.0,
         "atr": 8.86,
-        "stop": 366.71,
-        "target": 406.57,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "BUVA",
-      "sector": "Consumer Cyclical",
-      "score": 7.59,
-      "levels": {
-        "ticker": "BUVA",
-        "as_of_date": "2026-12-21",
-        "setup": "atr_band",
-        "entry": 312.0,
-        "atr": 20.29,
-        "stop": 281.57,
-        "target": 372.86,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "PWON",
-      "sector": "Real Estate",
-      "score": 6.85,
-      "levels": {
-        "ticker": "PWON",
-        "as_of_date": "2026-12-21",
-        "setup": "atr_band",
-        "entry": 312.0,
-        "atr": 9.29,
-        "stop": 298.07,
-        "target": 339.86,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "JSMR",
-      "sector": "Industrials",
-      "score": 6.54,
-      "levels": {
-        "ticker": "JSMR",
-        "as_of_date": "2026-12-21",
-        "setup": "atr_band",
-        "entry": 2770.0,
-        "atr": 83.57,
-        "stop": 2644.64,
-        "target": 3020.71,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "TLKM",
-      "sector": "Communication Services",
-      "score": 6.37,
-      "levels": {
-        "ticker": "TLKM",
-        "as_of_date": "2026-12-21",
-        "setup": "breakout",
-        "entry": 2170.0,
-        "atr": 65.71,
-        "stop": 2071.43,
-        "target": 2367.14,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "BBCA",
-      "sector": "Financial Services",
-      "score": 5.29,
-      "levels": {
-        "ticker": "BBCA",
-        "as_of_date": "2026-12-21",
-        "setup": "atr_band",
-        "entry": 5975.0,
-        "atr": 171.43,
-        "stop": 5717.86,
-        "target": 6489.29,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "INDF",
-      "sector": "Consumer Defensive",
-      "score": 4.68,
-      "levels": {
-        "ticker": "INDF",
-        "as_of_date": "2026-12-21",
-        "setup": "atr_band",
-        "entry": 7275.0,
-        "atr": 176.79,
-        "stop": 7009.82,
-        "target": 7805.36,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "ASII",
-      "sector": "Industrials",
-      "score": 4.63,
-      "levels": {
-        "ticker": "ASII",
-        "as_of_date": "2026-12-21",
-        "setup": "atr_band",
-        "entry": 5650.0,
-        "atr": 139.29,
-        "stop": 5441.07,
-        "target": 6067.86,
+        "stop": 364.71,
+        "target": 404.57,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
@@ -159,15 +40,134 @@
     {
       "ticker": "GGRM",
       "sector": "Consumer Defensive",
-      "score": 4.27,
+      "score": 5.99,
       "levels": {
         "ticker": "GGRM",
-        "as_of_date": "2026-12-21",
+        "as_of_date": "2026-12-22",
         "setup": "atr_band",
-        "entry": 16475.0,
-        "atr": 566.07,
-        "stop": 15625.89,
-        "target": 18173.21,
+        "entry": 16800.0,
+        "atr": 578.57,
+        "stop": 15932.14,
+        "target": 18535.71,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "JSMR",
+      "sector": "Industrials",
+      "score": 5.38,
+      "levels": {
+        "ticker": "JSMR",
+        "as_of_date": "2026-12-22",
+        "setup": "atr_band",
+        "entry": 2740.0,
+        "atr": 82.14,
+        "stop": 2616.79,
+        "target": 2986.43,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "AMRT",
+      "sector": "Consumer Defensive",
+      "score": 4.37,
+      "levels": {
+        "ticker": "AMRT",
+        "as_of_date": "2026-12-22",
+        "setup": "breakout",
+        "entry": 1075.0,
+        "atr": 31.79,
+        "stop": 1027.32,
+        "target": 1170.36,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "PWON",
+      "sector": "Real Estate",
+      "score": 3.97,
+      "levels": {
+        "ticker": "PWON",
+        "as_of_date": "2026-12-22",
+        "setup": "atr_band",
+        "entry": 314.0,
+        "atr": 9.43,
+        "stop": 299.86,
+        "target": 342.29,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "TLKM",
+      "sector": "Communication Services",
+      "score": 3.85,
+      "levels": {
+        "ticker": "TLKM",
+        "as_of_date": "2026-12-22",
+        "setup": "breakout",
+        "entry": 2160.0,
+        "atr": 62.14,
+        "stop": 2066.79,
+        "target": 2346.43,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "KPIG",
+      "sector": "Real Estate",
+      "score": 3.57,
+      "levels": {
+        "ticker": "KPIG",
+        "as_of_date": "2026-12-22",
+        "setup": "atr_band",
+        "entry": 29.0,
+        "atr": 1.5,
+        "stop": 26.75,
+        "target": 33.5,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "BBCA",
+      "sector": "Financial Services",
+      "score": 3.02,
+      "levels": {
+        "ticker": "BBCA",
+        "as_of_date": "2026-12-22",
+        "setup": "atr_band",
+        "entry": 5975.0,
+        "atr": 166.07,
+        "stop": 5725.89,
+        "target": 6473.21,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "ASII",
+      "sector": "Industrials",
+      "score": 2.75,
+      "levels": {
+        "ticker": "ASII",
+        "as_of_date": "2026-12-22",
+        "setup": "atr_band",
+        "entry": 5600.0,
+        "atr": 130.36,
+        "stop": 5404.46,
+        "target": 5991.07,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
