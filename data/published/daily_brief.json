@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T17:30:06+00:00",
+  "generated_at_utc": "2026-12-24T17:24:34+00:00",
   "strategy_status": "naive_momentum_interim",
   "base_capital_idr": 100000000,
   "shortlist": [
@@ -32,23 +32,6 @@
         "atr": 60.71,
         "stop": 2088.93,
         "target": 2362.14,
-        "rr_ratio": 2.0
-      },
-      "position_pct": 10.0,
-      "position_idr": 10000000.0
-    },
-    {
-      "ticker": "BUVA",
-      "sector": "Consumer Cyclical",
-      "score": 7.59,
-      "levels": {
-        "ticker": "BUVA",
-        "as_of_date": "2026-12-23",
-        "setup": "atr_band",
-        "entry": 312.0,
-        "atr": 21.43,
-        "stop": 279.86,
-        "target": 376.29,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
@@ -168,6 +151,23 @@
         "atr": 1.64,
         "stop": 26.54,
         "target": 33.93,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "SSIA",
+      "sector": "Industrials",
+      "score": 3.37,
+      "levels": {
+        "ticker": "SSIA",
+        "as_of_date": "2026-12-23",
+        "setup": "atr_band",
+        "entry": 1075.0,
+        "atr": 42.5,
+        "stop": 1011.25,
+        "target": 1202.5,
         "rr_ratio": 2.0
       },
       "position_pct": 10.0,
