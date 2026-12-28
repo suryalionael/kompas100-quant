@@ -1,0 +1,206 @@
+[
+  {
+    "date": "2026-12-28",
+    "ticker": "ACES",
+    "action": "hold",
+    "technical_notes": "RSI14 57.3; 20D momentum +3.9%; +7.8% vs MA200; -4.4% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +5.2pp",
+    "fundamental_notes": "P/E 8.1x; P/BV 0.98x; ROE 12.2%; DER 0.14x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 370, stop 356, target 397); sector: Consumer Cyclical",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": -0.27,
+      "today_return_pct": -1.6,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "AMRT",
+    "action": "close",
+    "technical_notes": "RSI14 52.1; 20D momentum +1.0%; -17.2% vs MA200; -46.1% from 52w high; 20D relative strength vs IHSG +2.3pp",
+    "fundamental_notes": "P/E 12.8x; P/BV 2.45x; ROE 19.4%; DER 0.10x; overall health 91/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": -0.85,
+      "today_return_pct": -2.76,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "GGRM",
+    "action": "hold",
+    "technical_notes": "RSI14 52.9; 20D momentum +7.6%; +3.1% vs MA200; -22.3% from 52w high; 20D relative strength vs IHSG +8.9pp",
+    "fundamental_notes": "P/E 6.4x; P/BV 0.49x; ROE 7.8%; overall health 90/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 16,950, stop 16,200, target 18,450); sector: Consumer Defensive",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": -0.06,
+      "today_return_pct": 1.8,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "HRTA",
+    "action": "hold",
+    "technical_notes": "RSI14 36.7; 20D momentum +3.7%; -37.3% vs MA200; -62.1% from 52w high; 20D relative strength vs IHSG +5.0pp",
+    "fundamental_notes": "P/E 4.6x; P/BV 1.53x; ROE 38.5%; DER 1.05x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 1,275, stop 1,206, target 1,413); sector: Consumer Cyclical",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": -0.5,
+      "today_return_pct": -2.67,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "INDF",
+    "action": "open",
+    "technical_notes": "RSI14 52.0; 20D momentum +2.5%; +8.0% vs MA200; -4.6% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +3.8pp",
+    "fundamental_notes": "P/E 6.0x; P/BV 0.80x; ROE 13.1%; DER 0.60x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 7,300, stop 7,032, target 7,836); sector: Consumer Defensive",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": 0.03,
+      "today_return_pct": 0.69,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "ISAT",
+    "action": "open",
+    "technical_notes": "RSI14 44.6; 20D momentum +4.5%; -28.5% vs MA200; -51.6% from 52w high; 20D relative strength vs IHSG +5.8pp",
+    "fundamental_notes": "P/E 6.3x; P/BV 1.15x; ROE 18.1%; DER 1.72x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 1,380, stop 1,318, target 1,503); sector: Communication Services",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": -0.61,
+      "today_return_pct": 2.99,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "JSMR",
+    "action": "hold",
+    "technical_notes": "RSI14 52.5; 20D momentum +6.6%; -1.3% vs MA200; -24.9% from 52w high; 20D relative strength vs IHSG +7.9pp",
+    "fundamental_notes": "P/E 5.7x; P/BV 0.54x; ROE 7.9%; DER 1.21x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 2,750, stop 2,628, target 2,994); sector: Industrials",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": -0.46,
+      "today_return_pct": -1.79,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "KPIG",
+    "action": "close",
+    "technical_notes": "RSI14 45.9; 20D momentum -6.7%; -60.4% vs MA200; -90.7% from 52w high; 20D relative strength vs IHSG -5.4pp",
+    "fundamental_notes": "P/E 6.6x; P/BV 0.11x; ROE 1.6%; DER 0.18x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": 0.42,
+      "today_return_pct": -3.45,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "PWON",
+    "action": "hold",
+    "technical_notes": "RSI14 59.6; 20D momentum +3.2%; +12.6% vs MA200; -23.7% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +4.5pp",
+    "fundamental_notes": "P/E 7.5x; P/BV 0.65x; ROE 9.0%; DER 0.22x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 318, stop 304, target 346); sector: Real Estate",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": 0.29,
+      "today_return_pct": 1.92,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "SSIA",
+    "action": "hold",
+    "technical_notes": "RSI14 42.1; 20D momentum +1.9%; -29.0% vs MA200; -46.7% from 52w high; 20D relative strength vs IHSG +3.2pp",
+    "fundamental_notes": "P/E 20.4x; P/BV 0.86x; ROE 6.1%; DER 0.28x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 1,055, stop 994, target 1,177); sector: Industrials",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": -0.64,
+      "today_return_pct": -1.86,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "TLKM",
+    "action": "hold",
+    "technical_notes": "RSI14 51.2; 20D momentum +6.5%; -14.3% vs MA200; -42.0% from 52w high; 20D relative strength vs IHSG +7.8pp",
+    "fundamental_notes": "P/E 13.4x; P/BV 1.76x; ROE 16.3%; DER 0.56x; overall health 91/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 2,140, stop 2,046, target 2,329); sector: Communication Services",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": -0.92,
+      "today_return_pct": -1.83,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "UNTR",
+    "action": "hold",
+    "technical_notes": "RSI14 49.4; 20D momentum +3.0%; -3.1% vs MA200; -22.2% from 52w high; 20D relative strength vs IHSG +4.3pp",
+    "fundamental_notes": "P/E 11.4x; P/BV 0.87x; ROE 7.4%; DER 0.27x; overall health 100/100",
+    "macro_notes": "IHSG regime: Strong Bear (score -3); IHSG close 5173.86; 20D annualized volatility 18.09%",
+    "risk_notes": "position size 10.0% (Rp 10,000,000); R:R 2.0:1 (entry 24,650, stop 23,790, target 26,370); sector: Basic Materials",
+    "money_flow_proxies": {
+      "date": "2026-12-28",
+      "volume_zscore": 0.46,
+      "today_return_pct": -1.3,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  }
+]
