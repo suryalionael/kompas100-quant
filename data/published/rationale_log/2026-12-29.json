@@ -1,0 +1,223 @@
+[
+  {
+    "date": "2026-12-29",
+    "ticker": "ACES",
+    "action": "close",
+    "technical_notes": "RSI14 62.7; 20D momentum +5.6%; +10.1% vs MA200; -2.3% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +9.7pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": 0.57,
+      "today_return_pct": 2.16,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "EXCL",
+    "action": "open",
+    "technical_notes": "RSI14 55.8; 20D momentum +7.2%; -23.9% vs MA200; -59.1% from 52w high; 20D relative strength vs IHSG +11.3pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position size 25.0% (Rp 25,000,000); R:R 2.0:1 (entry 1,860, stop 1,763, target 2,054)",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": 0.26,
+      "today_return_pct": 4.49,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "GGRM",
+    "action": "close",
+    "technical_notes": "RSI14 53.8; 20D momentum +5.7%; +3.4% vs MA200; -22.0% from 52w high; 20D relative strength vs IHSG +9.8pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.81,
+      "today_return_pct": 0.44,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "HRTA",
+    "action": "close",
+    "technical_notes": "RSI14 38.4; 20D momentum -2.7%; -36.5% vs MA200; -61.8% from 52w high; 20D relative strength vs IHSG +1.4pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.36,
+      "today_return_pct": 0.78,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "INDF",
+    "action": "close",
+    "technical_notes": "RSI14 51.0; 20D momentum +1.0%; +7.5% vs MA200; -4.9% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +5.1pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -1.04,
+      "today_return_pct": -0.34,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ISAT",
+    "action": "close",
+    "technical_notes": "RSI14 47.5; 20D momentum +1.1%; -27.4% vs MA200; -50.9% from 52w high; 20D relative strength vs IHSG +5.2pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.53,
+      "today_return_pct": 1.45,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "JSMR",
+    "action": "close",
+    "technical_notes": "RSI14 51.7; 20D momentum +5.8%; -1.6% vs MA200; -25.2% from 52w high; 20D relative strength vs IHSG +9.9pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.52,
+      "today_return_pct": -0.36,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "PTRO",
+    "action": "open",
+    "technical_notes": "RSI14 55.4; 20D momentum +9.1%; -39.6% vs MA200; -80.5% from 52w high; 20D relative strength vs IHSG +13.1pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position size 25.0% (Rp 25,000,000); R:R 2.0:1 (entry 2,530, stop 2,301, target 2,989)",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": 1.0,
+      "today_return_pct": -5.6,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "PWON",
+    "action": "close",
+    "technical_notes": "RSI14 56.2; 20D momentum +0.6%; +11.3% vs MA200; -24.7% from 52w high; full MA bullish alignment (MA20>MA50>MA200); 20D relative strength vs IHSG +4.7pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.92,
+      "today_return_pct": -1.26,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "RATU",
+    "action": "open",
+    "technical_notes": "RSI14 81.3; 20D momentum +87.2%; -11.3% vs MA200; -67.1% from 52w high; 20D relative strength vs IHSG +91.3pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position size 25.0% (Rp 25,000,000); R:R 2.0:1 (entry 3,800, stop 3,393, target 4,614)",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.2,
+      "today_return_pct": 1.6,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "SSIA",
+    "action": "close",
+    "technical_notes": "RSI14 46.6; 20D momentum +0.0%; -27.3% vs MA200; -45.5% from 52w high; 20D relative strength vs IHSG +4.1pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.32,
+      "today_return_pct": 2.37,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "TLKM",
+    "action": "close",
+    "technical_notes": "RSI14 55.0; 20D momentum +6.9%; -12.6% vs MA200; -40.9% from 52w high; 20D relative strength vs IHSG +10.9pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.58,
+      "today_return_pct": 1.87,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": true
+    },
+    "money_flow_notes": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "UNTR",
+    "action": "close",
+    "technical_notes": "RSI14 44.4; 20D momentum +1.3%; -5.2% vs MA200; -24.0% from 52w high; 20D relative strength vs IHSG +5.3pp",
+    "fundamental_notes": "fundamental data unavailable",
+    "macro_notes": "IHSG regime: Strong Bear (score -4); IHSG close 5120.6; 20D annualized volatility 16.95%",
+    "risk_notes": "position closed \u2014 dropped out of today's shortlist",
+    "money_flow_proxies": {
+      "date": "2026-12-29",
+      "volume_zscore": -0.18,
+      "today_return_pct": -2.23,
+      "volume_spike_no_followthrough": false,
+      "price_up_declining_volume": false
+    },
+    "money_flow_notes": null
+  }
+]
