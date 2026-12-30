@@ -1,58 +1,177 @@
 {
-  "generated_at_utc": "2026-12-29T18:14:10+00:00",
+  "generated_at_utc": "2026-12-30T17:53:54+00:00",
   "strategy_status": "naive_momentum_interim",
   "base_capital_idr": 100000000,
   "shortlist": [
     {
-      "ticker": "RATU",
-      "sector": "",
-      "score": 87.19,
+      "ticker": "JSMR",
+      "sector": "Industrials",
+      "score": 14.0,
       "levels": {
-        "ticker": "RATU",
-        "as_of_date": "2026-12-29",
-        "setup": "atr_band",
-        "entry": 3800.0,
-        "atr": 271.43,
-        "stop": 3392.86,
-        "target": 4614.29,
+        "ticker": "JSMR",
+        "as_of_date": "2026-12-30",
+        "setup": "breakout",
+        "entry": 2850.0,
+        "atr": 90.71,
+        "stop": 2713.93,
+        "target": 3122.14,
         "rr_ratio": 2.0
       },
-      "position_pct": 25.0,
-      "position_idr": 25000000.0
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
     },
     {
-      "ticker": "PTRO",
-      "sector": "",
-      "score": 9.05,
+      "ticker": "TAPG",
+      "sector": "Consumer Defensive",
+      "score": 7.44,
       "levels": {
-        "ticker": "PTRO",
-        "as_of_date": "2026-12-29",
-        "setup": "atr_band",
-        "entry": 2530.0,
-        "atr": 152.86,
-        "stop": 2300.71,
-        "target": 2988.57,
+        "ticker": "TAPG",
+        "as_of_date": "2026-12-30",
+        "setup": "breakout",
+        "entry": 1805.0,
+        "atr": 46.79,
+        "stop": 1734.82,
+        "target": 1945.36,
         "rr_ratio": 2.0
       },
-      "position_pct": 25.0,
-      "position_idr": 25000000.0
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
     },
     {
-      "ticker": "EXCL",
-      "sector": "",
-      "score": 7.2,
+      "ticker": "ACES",
+      "sector": "Consumer Cyclical",
+      "score": 5.03,
       "levels": {
-        "ticker": "EXCL",
-        "as_of_date": "2026-12-29",
-        "setup": "atr_band",
-        "entry": 1860.0,
-        "atr": 64.64,
-        "stop": 1763.04,
-        "target": 2053.93,
+        "ticker": "ACES",
+        "as_of_date": "2026-12-30",
+        "setup": "breakout",
+        "entry": 376.0,
+        "atr": 9.0,
+        "stop": 362.5,
+        "target": 403.0,
         "rr_ratio": 2.0
       },
-      "position_pct": 25.0,
-      "position_idr": 25000000.0
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "TLKM",
+      "sector": "Communication Services",
+      "score": 4.33,
+      "levels": {
+        "ticker": "TLKM",
+        "as_of_date": "2026-12-30",
+        "setup": "breakout",
+        "entry": 2170.0,
+        "atr": 67.14,
+        "stop": 2069.29,
+        "target": 2371.43,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "SSIA",
+      "sector": "Industrials",
+      "score": 1.83,
+      "levels": {
+        "ticker": "SSIA",
+        "as_of_date": "2026-12-30",
+        "setup": "atr_band",
+        "entry": 1115.0,
+        "atr": 42.14,
+        "stop": 1051.79,
+        "target": 1241.43,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "BBCA",
+      "sector": "Financial Services",
+      "score": 1.68,
+      "levels": {
+        "ticker": "BBCA",
+        "as_of_date": "2026-12-30",
+        "setup": "breakout",
+        "entry": 6050.0,
+        "atr": 142.86,
+        "stop": 5835.71,
+        "target": 6478.57,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "INDF",
+      "sector": "Consumer Defensive",
+      "score": 1.04,
+      "levels": {
+        "ticker": "INDF",
+        "as_of_date": "2026-12-30",
+        "setup": "atr_band",
+        "entry": 7275.0,
+        "atr": 175.0,
+        "stop": 7012.5,
+        "target": 7800.0,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "UNTR",
+      "sector": "Basic Materials",
+      "score": 0.53,
+      "levels": {
+        "ticker": "UNTR",
+        "as_of_date": "2026-12-30",
+        "setup": "pullback",
+        "entry": 23750.0,
+        "atr": 607.14,
+        "stop": 22839.29,
+        "target": 25571.43,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "BBRI",
+      "sector": "Financial Services",
+      "score": -0.33,
+      "levels": {
+        "ticker": "BBRI",
+        "as_of_date": "2026-12-30",
+        "setup": "breakout",
+        "entry": 3060.0,
+        "atr": 73.57,
+        "stop": 2949.64,
+        "target": 3280.71,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
+    },
+    {
+      "ticker": "ISAT",
+      "sector": "Communication Services",
+      "score": -0.71,
+      "levels": {
+        "ticker": "ISAT",
+        "as_of_date": "2026-12-30",
+        "setup": "atr_band",
+        "entry": 1390.0,
+        "atr": 43.21,
+        "stop": 1325.18,
+        "target": 1519.64,
+        "rr_ratio": 2.0
+      },
+      "position_pct": 10.0,
+      "position_idr": 10000000.0
     }
   ]
 }
